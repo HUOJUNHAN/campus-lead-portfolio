@@ -93,7 +93,7 @@ body{background:var(--page-bg);line-height:1.75}.container{max-width:1200px}.top
 .welcome-note{display:inline-block;margin:0 0 16px;padding:7px 12px;border-left:2px solid #b08d61;background:#f2eadc;color:#80674d;font-size:13px;letter-spacing:.04em}.welcome-gift{padding:0 0 8px;background:#fcf9f2}.gift-card{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;margin-top:54px;padding:30px 38px;border:1px solid #e4d5c0;background:#f5ecdf;border-radius:6px;overflow:hidden}.gift-kicker{font-size:11px;letter-spacing:.16em;color:#a18664;font-weight:700}.gift-copy h2{font-size:clamp(27px,3vw,39px);line-height:1.4;margin:12px 0 14px;color:#4c3b2d}.gift-copy h2 span{color:#8c6c4a}.gift-copy p{font-size:14px;line-height:1.9;color:#76695b;max-width:420px;margin:0 0 20px}.gift-button{border:0;border-radius:4px;padding:12px 17px;background:#5d4a37;color:#fffdf8;font-size:13px;font-weight:700;min-height:46px}.gift-copy small{display:block;margin-top:10px;font-size:11px;color:#9a8873}.gift-poster{border:1px solid #e4d4be;border-radius:5px;background:#fffaf2;padding:8px;max-width:360px;width:100%;justify-self:center;box-shadow:0 12px 26px rgba(74,57,36,.09);text-align:left;overflow:hidden}.gift-poster img{display:block;width:100%;max-height:420px;object-fit:contain;background:#102339}.gift-poster span{display:block;padding:9px 4px 3px;color:#81715f;font-size:11px}.gift-poster:focus-visible,.gift-button:focus-visible{outline:2px solid #99724a;outline-offset:3px}@media(max-width:760px){.welcome-note{font-size:12px}.gift-card{grid-template-columns:1fr;gap:22px;margin-top:34px;padding:22px}.gift-copy h2{font-size:27px}.gift-poster{max-width:360px}.gift-poster img{max-height:380px}.gift-button{width:100%;min-height:48px}}
 
 .gift-actions{display:flex;flex-wrap:wrap;gap:10px}.gift-actions .gift-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.gift-secondary{background:transparent;border:1px solid #cbb89f;border-radius:4px;padding:11px 16px;color:#604c3a;font-size:13px;font-weight:700;min-height:46px}.gift-secondary:hover{background:#eee2d2}@media(max-width:760px){.gift-actions{display:grid;grid-template-columns:1fr 1fr}.gift-actions .gift-button,.gift-secondary{width:100%}}
-</style>
+.nav-wrapper>a.resume-download{display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:nowrap;cursor:pointer;background:var(--navy);color:#fff;border:0;padding:10px 14px;border-radius:4px;font-size:11px;font-weight:600}@media(max-width:760px){.nav-wrapper>a.resume-download{margin-left:auto;padding:7px 10px}}</style>
 </head>
 <body>
 
@@ -116,9 +116,9 @@ body{background:var(--page-bg);line-height:1.75}.container{max-width:1200px}.top
         </ul>
       </nav>
 
-      <button class="hud-pill mono" onclick="window.print()" title="Export professional PDF resume">
-        <span>Export PDF</span> &rarr;
-      </button>
+      <a class="hud-pill mono resume-download" href="huo-junhan-resume.pdf" download="Huo-Junhan-Resume.pdf" title="Download PDF resume">
+        <span>Download PDF</span> &darr;
+      </a>
     </div>
   </header>
 
